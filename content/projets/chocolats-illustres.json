@@ -1,0 +1,18 @@
+{
+  "titre": "Chocolats illustrés",
+  "sous_titre": "Tablettes en édition spéciale",
+  "marque": "Peanuts × Sophie M.",
+  "type": "Packshot studio",
+  "univers": "Gourmandise",
+  "texte": "Des tablettes aux couleurs franches, posées sur des fonds en aplats et éclairées comme des objets graphiques.",
+  "ordre": 100,
+  "couverture": "/media/projets/chocolats-illustres/01.webp",
+  "photos": [
+    "/media/projets/chocolats-illustres/01.webp",
+    "/media/projets/chocolats-illustres/02.webp",
+    "/media/projets/chocolats-illustres/03.webp",
+    "/media/projets/chocolats-illustres/04.webp",
+    "/media/projets/chocolats-illustres/05.webp",
+    "/media/projets/chocolats-illustres/06.webp"
+  ]
+}

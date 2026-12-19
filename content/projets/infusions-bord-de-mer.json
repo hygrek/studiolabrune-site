@@ -1,0 +1,19 @@
+{
+  "titre": "Infusions, bord de mer",
+  "sous_titre": "Boîtes en dégradé sur les rochers",
+  "marque": "",
+  "type": "Packshot créatif",
+  "univers": "Gourmandise",
+  "texte": "Des boîtes aux dégradés pastel face à la Méditerranée : rochers, eau turquoise, abricots et miroirs pour jouer avec le ciel.",
+  "ordre": 50,
+  "couverture": "/media/projets/infusions-bord-de-mer/01.webp",
+  "photos": [
+    "/media/projets/infusions-bord-de-mer/01.webp",
+    "/media/projets/infusions-bord-de-mer/02.webp",
+    "/media/projets/infusions-bord-de-mer/03.webp",
+    "/media/projets/infusions-bord-de-mer/04.webp",
+    "/media/projets/infusions-bord-de-mer/05.webp",
+    "/media/projets/infusions-bord-de-mer/06.webp",
+    "/media/projets/infusions-bord-de-mer/07.webp"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "titre": "Douceurs",
+  "sous_titre": "Macarons et biscuits",
+  "marque": "",
+  "type": "Packshot studio",
+  "univers": "Gourmandise",
+  "texte": "Des boîtes métal et des biscuits emballés, sur un rouge franc. Compositions en motif et en éclaté pour un rendu gourmand et graphique.",
+  "ordre": 140,
+  "couverture": "/media/projets/douceurs/01.webp",
+  "photos": [
+    "/media/projets/douceurs/01.webp",
+    "/media/projets/douceurs/02.webp",
+    "/media/projets/douceurs/03.webp",
+    "/media/projets/douceurs/04.webp",
+    "/media/projets/douceurs/05.webp"
+  ]
+}

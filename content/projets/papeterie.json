@@ -1,0 +1,22 @@
+{
+  "titre": "Petits mots",
+  "sous_titre": "Cartes, plaques et papeterie",
+  "marque": "",
+  "type": "Packshot studio",
+  "univers": "Papeterie & jeux",
+  "texte": "Cartes et objets de papeterie aux messages pleins d'humour : ombres de fleurs séchées, paniers métalliques et fonds colorés.",
+  "ordre": 170,
+  "couverture": "/media/projets/papeterie/01.webp",
+  "photos": [
+    "/media/projets/papeterie/01.webp",
+    "/media/projets/papeterie/02.webp",
+    "/media/projets/papeterie/03.webp",
+    "/media/projets/papeterie/04.webp",
+    "/media/projets/papeterie/05.webp",
+    "/media/projets/papeterie/06.webp",
+    "/media/projets/papeterie/07.webp",
+    "/media/projets/papeterie/08.webp",
+    "/media/projets/papeterie/09.webp",
+    "/media/projets/papeterie/10.webp"
+  ]
+}

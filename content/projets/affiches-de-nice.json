@@ -1,0 +1,19 @@
+{
+  "titre": "Affiches de Nice",
+  "sous_titre": "Illustrations dans le Vieux-Nice",
+  "marque": "",
+  "type": "Packshot créatif",
+  "univers": "Papeterie & jeux",
+  "texte": "Des affiches illustrées photographiées dans les ruelles du Vieux-Nice : glycine, escaliers en pierre et ombres du soir.",
+  "ordre": 130,
+  "couverture": "/media/projets/affiches-de-nice/01.webp",
+  "photos": [
+    "/media/projets/affiches-de-nice/01.webp",
+    "/media/projets/affiches-de-nice/02.webp",
+    "/media/projets/affiches-de-nice/03.webp",
+    "/media/projets/affiches-de-nice/04.webp",
+    "/media/projets/affiches-de-nice/05.webp",
+    "/media/projets/affiches-de-nice/06.webp",
+    "/media/projets/affiches-de-nice/07.webp"
+  ]
+}

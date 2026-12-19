@@ -1,0 +1,14 @@
+{
+  "titre": "Bracelets",
+  "sous_titre": "Bijoux perlés",
+  "marque": "",
+  "type": "Packshot créatif",
+  "univers": "Mode & accessoires",
+  "texte": "Des bracelets perlés posés au sol, dans une flaque de lumière, avec un ruban doré.",
+  "ordre": 200,
+  "couverture": "/media/projets/bracelets/01.webp",
+  "photos": [
+    "/media/projets/bracelets/01.webp",
+    "/media/projets/bracelets/02.webp"
+  ]
+}

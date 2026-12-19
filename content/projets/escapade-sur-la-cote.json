@@ -1,0 +1,24 @@
+{
+  "titre": "Escapade sur la côte",
+  "sous_titre": "Sacs, trousses et linge de maison face à la mer",
+  "marque": "",
+  "type": "Packshot créatif",
+  "univers": "Mode & accessoires",
+  "texte": "Des sacs en crochet à sequins, des trousses rayées et du linge brodé mis en scène sur les rochers de la Côte d'Azur : serviette marine, citrons, cerises et fleurs des champs pour un été lumineux.",
+  "ordre": 10,
+  "couverture": "/media/projets/escapade-sur-la-cote/01.webp",
+  "photos": [
+    "/media/projets/escapade-sur-la-cote/01.webp",
+    "/media/projets/escapade-sur-la-cote/02.webp",
+    "/media/projets/escapade-sur-la-cote/03.webp",
+    "/media/projets/escapade-sur-la-cote/04.webp",
+    "/media/projets/escapade-sur-la-cote/05.webp",
+    "/media/projets/escapade-sur-la-cote/06.webp",
+    "/media/projets/escapade-sur-la-cote/07.webp",
+    "/media/projets/escapade-sur-la-cote/08.webp",
+    "/media/projets/escapade-sur-la-cote/09.webp",
+    "/media/projets/escapade-sur-la-cote/10.webp",
+    "/media/projets/escapade-sur-la-cote/11.webp",
+    "/media/projets/escapade-sur-la-cote/12.webp"
+  ]
+}

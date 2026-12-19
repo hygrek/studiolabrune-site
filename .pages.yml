@@ -1,0 +1,52 @@
+# Espace d'administration Pages CMS (https://app.pagescms.org)
+media:
+  input: media
+  output: /media
+content:
+  - name: projets
+    label: Projets
+    type: collection
+    path: content/projets
+    format: json
+    filename: "{fields.titre}.json"
+    view:
+      fields: [titre, type, univers, ordre]
+      primary: titre
+      sort: [ordre, titre]
+    fields:
+      - { name: titre, label: Titre du projet, type: string, required: true }
+      - { name: sous_titre, label: Sous-titre, type: string }
+      - { name: marque, label: Marque (laisser vide si confidentielle), type: string }
+      - name: type
+        label: Type
+        type: select
+        options: { values: ["Packshot créatif", "Packshot studio"] }
+      - name: univers
+        label: Univers
+        type: select
+        options: { values: ["Déco & art de vivre", "Beauté & soin", "Gourmandise", "Fêtes", "Papeterie & jeux", "Mode & accessoires"] }
+      - { name: texte, label: Description, type: text }
+      - { name: ordre, label: "Ordre d'affichage (petit = en premier)", type: number }
+      - { name: couverture, label: Photo de couverture, type: image }
+      - { name: photos, label: Photos de la série, type: image, list: true }
+  - name: accueil
+    label: Page d'accueil
+    type: file
+    path: content/accueil.json
+    format: json
+    fields:
+      - name: hero
+        label: Photos plein écran (défilement)
+        type: object
+        list: true
+        fields:
+          - { name: image, label: Photo, type: image }
+          - { name: cadrage, label: "Cadrage (ex. 50% 50%)", type: string }
+          - { name: description, label: Description de la photo, type: string }
+      - { name: selection, label: Sélection, type: image, list: true }
+      - { name: savoir_faire_creatif, label: Photo Packshot créatif (accueil), type: image }
+      - { name: savoir_faire_studio, label: Photo Packshot studio (accueil), type: image }
+      - { name: prestation_creatif, label: Photo Packshot créatif (Prestations), type: image }
+      - { name: prestation_studio, label: Photo Packshot studio (Prestations), type: image }
+      - { name: bande_lucie, label: Photos page Lucie, type: image, list: true }
+      - { name: portrait, label: Portrait de Lucie, type: image }

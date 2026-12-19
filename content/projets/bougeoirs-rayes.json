@@ -1,0 +1,19 @@
+{
+  "titre": "Bougeoirs rayés",
+  "sous_titre": "Céramiques et bougies peintes",
+  "marque": "",
+  "type": "Packshot studio",
+  "univers": "Déco & art de vivre",
+  "texte": "Des bougeoirs en céramique aux rayures graphiques, entre lilas, bordeaux et vert sapin. Miroirs et arches structurent la composition.",
+  "ordre": 70,
+  "couverture": "/media/projets/bougeoirs-rayes/01.webp",
+  "photos": [
+    "/media/projets/bougeoirs-rayes/01.webp",
+    "/media/projets/bougeoirs-rayes/02.webp",
+    "/media/projets/bougeoirs-rayes/03.webp",
+    "/media/projets/bougeoirs-rayes/04.webp",
+    "/media/projets/bougeoirs-rayes/05.webp",
+    "/media/projets/bougeoirs-rayes/06.webp",
+    "/media/projets/bougeoirs-rayes/07.webp"
+  ]
+}

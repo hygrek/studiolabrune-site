@@ -1,0 +1,25 @@
+{
+  "titre": "Allumettes illustrées",
+  "sous_titre": "Boîtes d'allumettes de créateurs",
+  "marque": "Archivist",
+  "type": "Packshot studio",
+  "univers": "Déco & art de vivre",
+  "texte": "Des boîtes d'allumettes aux illustrations vives, mises en scène sur des fonds colorés avec des blocs de plexiglas. Une lumière studio précise pour faire chanter les couleurs et les reflets.",
+  "ordre": 30,
+  "couverture": "/media/projets/allumettes-illustrees/01.webp",
+  "photos": [
+    "/media/projets/allumettes-illustrees/01.webp",
+    "/media/projets/allumettes-illustrees/02.webp",
+    "/media/projets/allumettes-illustrees/03.webp",
+    "/media/projets/allumettes-illustrees/04.webp",
+    "/media/projets/allumettes-illustrees/05.webp",
+    "/media/projets/allumettes-illustrees/06.webp",
+    "/media/projets/allumettes-illustrees/07.webp",
+    "/media/projets/allumettes-illustrees/08.webp",
+    "/media/projets/allumettes-illustrees/09.webp",
+    "/media/projets/allumettes-illustrees/10.webp",
+    "/media/projets/allumettes-illustrees/11.webp",
+    "/media/projets/allumettes-illustrees/12.webp",
+    "/media/projets/allumettes-illustrees/13.webp"
+  ]
+}

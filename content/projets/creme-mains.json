@@ -1,0 +1,17 @@
+{
+  "titre": "Crème mains",
+  "sous_titre": "Packaging sur maille",
+  "marque": "Institut Karité Paris",
+  "type": "Packshot studio",
+  "univers": "Beauté & soin",
+  "texte": "Un tube et son étui fleuri, posés sur une maille duveteuse framboise et prune. La matière textile répond au motif du packaging.",
+  "ordre": 180,
+  "couverture": "/media/projets/creme-mains/01.webp",
+  "photos": [
+    "/media/projets/creme-mains/01.webp",
+    "/media/projets/creme-mains/02.webp",
+    "/media/projets/creme-mains/03.webp",
+    "/media/projets/creme-mains/04.webp",
+    "/media/projets/creme-mains/05.webp"
+  ]
+}

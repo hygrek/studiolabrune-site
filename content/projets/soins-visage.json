@@ -1,0 +1,21 @@
+{
+  "titre": "Soins visage",
+  "sous_titre": "Textures, matcha et café",
+  "marque": "Myli & Jin",
+  "type": "Packshot studio",
+  "univers": "Beauté & soin",
+  "texte": "Une gamme de soins mise en scène par ses ingrédients : poudre de matcha, grains de café, textures étalées. Des fonds roses et des paniers miniatures pour une identité pop et fraîche.",
+  "ordre": 80,
+  "couverture": "/media/projets/soins-visage/01.webp",
+  "photos": [
+    "/media/projets/soins-visage/01.webp",
+    "/media/projets/soins-visage/02.webp",
+    "/media/projets/soins-visage/03.webp",
+    "/media/projets/soins-visage/04.webp",
+    "/media/projets/soins-visage/05.webp",
+    "/media/projets/soins-visage/06.webp",
+    "/media/projets/soins-visage/07.webp",
+    "/media/projets/soins-visage/08.webp",
+    "/media/projets/soins-visage/09.webp"
+  ]
+}

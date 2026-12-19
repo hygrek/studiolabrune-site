@@ -1,0 +1,24 @@
+{
+  "titre": "Bleu Klein",
+  "sous_titre": "Vases en céramique, en extérieur",
+  "marque": "OITO Atelier",
+  "type": "Packshot créatif",
+  "univers": "Déco & art de vivre",
+  "texte": "Une série solaire autour de vases d'un bleu profond : mosaïques niçoises, ciel d'été, fleurs et plumes de paon. Le soleil du Sud dessine des ombres franches qui donnent du volume à la matière.",
+  "ordre": 20,
+  "couverture": "/media/projets/vases-bleu-klein/01.webp",
+  "photos": [
+    "/media/projets/vases-bleu-klein/01.webp",
+    "/media/projets/vases-bleu-klein/02.webp",
+    "/media/projets/vases-bleu-klein/03.webp",
+    "/media/projets/vases-bleu-klein/04.webp",
+    "/media/projets/vases-bleu-klein/05.webp",
+    "/media/projets/vases-bleu-klein/06.webp",
+    "/media/projets/vases-bleu-klein/07.webp",
+    "/media/projets/vases-bleu-klein/08.webp",
+    "/media/projets/vases-bleu-klein/09.webp",
+    "/media/projets/vases-bleu-klein/10.webp",
+    "/media/projets/vases-bleu-klein/11.webp",
+    "/media/projets/vases-bleu-klein/12.webp"
+  ]
+}

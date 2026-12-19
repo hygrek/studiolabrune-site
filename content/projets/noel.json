@@ -1,0 +1,22 @@
+{
+  "titre": "Noël",
+  "sous_titre": "Cartes, coffrets et décorations",
+  "marque": "natural vibes · Piecely",
+  "type": "Packshot studio",
+  "univers": "Fêtes",
+  "texte": "Une campagne de fin d'année tout en rouge et vert sapin : chaussettes, houx, boules et coffrets cadeaux, sous une lumière studio chaude et contrastée.",
+  "ordre": 90,
+  "couverture": "/media/projets/noel/01.webp",
+  "photos": [
+    "/media/projets/noel/01.webp",
+    "/media/projets/noel/02.webp",
+    "/media/projets/noel/03.webp",
+    "/media/projets/noel/04.webp",
+    "/media/projets/noel/05.webp",
+    "/media/projets/noel/06.webp",
+    "/media/projets/noel/07.webp",
+    "/media/projets/noel/08.webp",
+    "/media/projets/noel/09.webp",
+    "/media/projets/noel/10.webp"
+  ]
+}

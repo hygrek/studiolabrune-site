@@ -1,0 +1,18 @@
+{
+  "titre": "Céramiques pastel",
+  "sous_titre": "Tasses émaillées sur lin",
+  "marque": "",
+  "type": "Packshot créatif",
+  "univers": "Déco & art de vivre",
+  "texte": "Des tasses aux émaux coulants, empilées sur du lin froissé. Une lumière de fenêtre, douce ou en contre-jour, pour souligner la brillance de l'émail.",
+  "ordre": 160,
+  "couverture": "/media/projets/ceramiques-pastel/01.webp",
+  "photos": [
+    "/media/projets/ceramiques-pastel/01.webp",
+    "/media/projets/ceramiques-pastel/02.webp",
+    "/media/projets/ceramiques-pastel/03.webp",
+    "/media/projets/ceramiques-pastel/04.webp",
+    "/media/projets/ceramiques-pastel/05.webp",
+    "/media/projets/ceramiques-pastel/06.webp"
+  ]
+}

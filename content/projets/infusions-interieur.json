@@ -1,0 +1,21 @@
+{
+  "titre": "Infusions, lumière d'intérieur",
+  "sous_titre": "Ombres de fenêtre et fruits rouges",
+  "marque": "",
+  "type": "Packshot créatif",
+  "univers": "Gourmandise",
+  "texte": "La même gamme, rentrée à l'intérieur : rayons de soleil rasants, ombres de feuillage, framboises et abricots pour une ambiance douce et gourmande.",
+  "ordre": 60,
+  "couverture": "/media/projets/infusions-interieur/01.webp",
+  "photos": [
+    "/media/projets/infusions-interieur/01.webp",
+    "/media/projets/infusions-interieur/02.webp",
+    "/media/projets/infusions-interieur/03.webp",
+    "/media/projets/infusions-interieur/04.webp",
+    "/media/projets/infusions-interieur/05.webp",
+    "/media/projets/infusions-interieur/06.webp",
+    "/media/projets/infusions-interieur/07.webp",
+    "/media/projets/infusions-interieur/08.webp",
+    "/media/projets/infusions-interieur/09.webp"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "hero": [
+    {
+      "image": "/media/accueil/accueil-1.webp",
+      "cadrage": "72% 50%",
+      "description": "Décoration en papier rouge et fleur jaune, photographiée en studio"
+    },
+    {
+      "image": "/media/projets/escapade-sur-la-cote/02.webp",
+      "cadrage": "50% 58%",
+      "description": "Sac en crochet rose à sequins sur du lin, face à la Méditerranée"
+    },
+    {
+      "image": "/media/projets/escapade-sur-la-cote/05.webp",
+      "cadrage": "62% 55%",
+      "description": "Trousses rayées et citrons sur la pierre, au bord de la mer"
+    }
+  ],
+  "selection": [
+    "/media/projets/escapade-sur-la-cote/01.webp",
+    "/media/projets/vases-bleu-klein/01.webp",
+    "/media/projets/bougeoirs-rayes/01.webp",
+    "/media/projets/parfums-galets/01.webp",
+    "/media/projets/escapade-sur-la-cote/02.webp",
+    "/media/projets/douceurs/01.webp",
+    "/media/projets/allumettes-illustrees/01.webp",
+    "/media/projets/infusions-bord-de-mer/01.webp",
+    "/media/projets/soins-visage/01.webp",
+    "/media/projets/noel/01.webp",
+    "/media/projets/escapade-sur-la-cote/05.webp",
+    "/media/projets/affiches-de-nice/01.webp",
+    "/media/projets/petit-dejeuner/01.webp",
+    "/media/projets/cartes-accouchement/01.webp",
+    "/media/projets/creme-mains/01.webp",
+    "/media/projets/chocolats-illustres/01.webp"
+  ],
+  "savoir_faire_creatif": "/media/projets/parfums-galets/01.webp",
+  "savoir_faire_studio": "/media/projets/bougeoirs-rayes/01.webp",
+  "prestation_creatif": "/media/projets/parfums-galets/01.webp",
+  "prestation_studio": "/media/projets/chocolats-illustres/01.webp",
+  "bande_lucie": [
+    "/media/projets/vases-bleu-klein/02.webp",
+    "/media/projets/chocolats-illustres/04.webp",
+    "/media/projets/parfums-galets/05.webp",
+    "/media/projets/bougeoirs-rayes/07.webp"
+  ],
+  "portrait": "https://static.wixstatic.com/media/34e88d_7f71a39acdf146cbb318786625217abc~mv2.jpg"
+}

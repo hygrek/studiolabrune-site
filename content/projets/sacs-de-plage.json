@@ -1,0 +1,18 @@
+{
+  "titre": "Sacs de plage",
+  "sous_titre": "Sur la Promenade des Anglais",
+  "marque": "",
+  "type": "Packshot créatif",
+  "univers": "Mode & accessoires",
+  "texte": "Des sacs rayés sur les fameuses chaises bleues de la Promenade et sur les galets, avec la mer en toile de fond. Une série 100 % niçoise.",
+  "ordre": 120,
+  "couverture": "/media/projets/sacs-de-plage/01.webp",
+  "photos": [
+    "/media/projets/sacs-de-plage/01.webp",
+    "/media/projets/sacs-de-plage/02.webp",
+    "/media/projets/sacs-de-plage/03.webp",
+    "/media/projets/sacs-de-plage/04.webp",
+    "/media/projets/sacs-de-plage/05.webp",
+    "/media/projets/sacs-de-plage/06.webp"
+  ]
+}

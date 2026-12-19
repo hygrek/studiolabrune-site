@@ -1,0 +1,25 @@
+{
+  "titre": "Cartes de l'accouchement",
+  "sous_titre": "Un coffret de cartes illustrées",
+  "marque": "",
+  "type": "Packshot créatif",
+  "univers": "Papeterie & jeux",
+  "texte": "Un coffret de cartes accompagnant la naissance, photographié en packshot et en situation : mains, lumière douce, papiers pastel et ombres portées.",
+  "ordre": 110,
+  "couverture": "/media/projets/cartes-accouchement/01.webp",
+  "photos": [
+    "/media/projets/cartes-accouchement/01.webp",
+    "/media/projets/cartes-accouchement/02.webp",
+    "/media/projets/cartes-accouchement/03.webp",
+    "/media/projets/cartes-accouchement/04.webp",
+    "/media/projets/cartes-accouchement/05.webp",
+    "/media/projets/cartes-accouchement/06.webp",
+    "/media/projets/cartes-accouchement/07.webp",
+    "/media/projets/cartes-accouchement/08.webp",
+    "/media/projets/cartes-accouchement/09.webp",
+    "/media/projets/cartes-accouchement/10.webp",
+    "/media/projets/cartes-accouchement/11.webp",
+    "/media/projets/cartes-accouchement/12.webp",
+    "/media/projets/cartes-accouchement/13.webp"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "titre": "Puzzles",
+  "sous_titre": "Puzzles illustrés en situation",
+  "marque": "Piecely",
+  "type": "Packshot créatif",
+  "univers": "Papeterie & jeux",
+  "texte": "Des puzzles illustrés photographiés sur table, avec une lumière de fin de journée et une main en action.",
+  "ordre": 190,
+  "couverture": "/media/projets/puzzles/01.webp",
+  "photos": [
+    "/media/projets/puzzles/01.webp",
+    "/media/projets/puzzles/02.webp",
+    "/media/projets/puzzles/03.webp"
+  ]
+}

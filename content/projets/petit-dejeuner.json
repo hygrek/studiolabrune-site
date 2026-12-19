@@ -1,0 +1,16 @@
+{
+  "titre": "Bonjour !",
+  "sous_titre": "Affiches et petit-déjeuner",
+  "marque": "",
+  "type": "Packshot créatif",
+  "univers": "Déco & art de vivre",
+  "texte": "Des affiches en situation autour d'une table de petit-déjeuner : œufs, citrons, pancakes, céramiques à cœurs. Une mise en scène vivante et lumineuse.",
+  "ordre": 150,
+  "couverture": "/media/projets/petit-dejeuner/01.webp",
+  "photos": [
+    "/media/projets/petit-dejeuner/01.webp",
+    "/media/projets/petit-dejeuner/02.webp",
+    "/media/projets/petit-dejeuner/03.webp",
+    "/media/projets/petit-dejeuner/04.webp"
+  ]
+}

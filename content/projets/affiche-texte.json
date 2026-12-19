@@ -1,0 +1,15 @@
+{
+  "titre": "Tout est en désordre",
+  "sous_titre": "Affiche typographique en famille",
+  "marque": "",
+  "type": "Packshot créatif",
+  "univers": "Papeterie & jeux",
+  "texte": "Une affiche typographique mise en scène dans la vie de famille : rideaux, ballons et mains d'enfant.",
+  "ordre": 210,
+  "couverture": "/media/projets/affiche-texte/01.webp",
+  "photos": [
+    "/media/projets/affiche-texte/01.webp",
+    "/media/projets/affiche-texte/02.webp",
+    "/media/projets/affiche-texte/03.webp"
+  ]
+}

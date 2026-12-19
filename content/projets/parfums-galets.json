@@ -1,0 +1,17 @@
+{
+  "titre": "Parfums sur galets",
+  "sous_titre": "Flacons illustrés, plage de Nice",
+  "marque": "",
+  "type": "Packshot créatif",
+  "univers": "Beauté & soin",
+  "texte": "Des flacons de parfum illustrés posés sur les galets de la Baie des Anges, jusqu'à l'écume. La lumière du bord de mer révèle la transparence du verre.",
+  "ordre": 40,
+  "couverture": "/media/projets/parfums-galets/01.webp",
+  "photos": [
+    "/media/projets/parfums-galets/01.webp",
+    "/media/projets/parfums-galets/02.webp",
+    "/media/projets/parfums-galets/03.webp",
+    "/media/projets/parfums-galets/04.webp",
+    "/media/projets/parfums-galets/05.webp"
+  ]
+}
