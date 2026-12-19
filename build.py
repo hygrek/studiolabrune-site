@@ -402,6 +402,16 @@ home(); projets(); prestations(); apropos(); contact()
 for k in range(len(PROJECTS)): project(k)
 open(os.path.join(OUT, 'assets/favicon.svg'), 'w').write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="32" fill="#F5D1DD"/><circle cx="32" cy="32" r="24" fill="#FF1F24"/></svg>')
 open(os.path.join(OUT, '_redirects'), 'w').write('/parcours /a-propos.html 301\n/portfolio /projets/ 301\n/portfolio-collections/* /projets/ 301\n/contact /contact.html 200\n')
+# GitHub Pages : redirections (pas de _redirects), 404, domaine
+def redirect(path, to):
+    fp = os.path.join(OUT, path, 'index.html'); os.makedirs(os.path.dirname(fp), exist_ok=True)
+    open(fp, 'w').write(f'<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>studio.La Brune</title><link rel="canonical" href="https://studiolabrune.com{to}"><meta http-equiv="refresh" content="0; url={to}"><meta name="robots" content="noindex"></head><body><a href="{to}">Continuer</a></body></html>')
+redirect('parcours', '/a-propos.html'); redirect('portfolio', '/projets/'); redirect('contact', '/contact.html')
+page('404.html', 'Page introuvable · studio.La Brune', 'Page introuvable.', """<script>if(location.pathname.indexOf('/portfolio-collections')===0)location.replace('/projets/')</script>
+<section class="phead"><div class="wrap"><h1>Page introuvable</h1><p class="sub lede">Cette page n'existe pas ou a été déplacée.</p><p style="margin-top:28px"><a class="btn" href="projets/">Voir les projets</a></p></div></section>""")
+fp = os.path.join(OUT, '404.html'); open(fp, 'w').write(open(fp).read().replace('<head>', '<head>\n<base href="/">', 1))
+open(os.path.join(OUT, 'CNAME'), 'w').write('studiolabrune.com\n')
+open(os.path.join(OUT, '.nojekyll'), 'w').write('')
 open(os.path.join(OUT, 'robots.txt'), 'w').write('User-agent: *\nAllow: /\nSitemap: https://studiolabrune.com/sitemap.xml\n')
 urls = ['', 'projets/', 'prestations.html', 'a-propos.html', 'contact.html'] + [f'projets/{p["slug"]}.html' for p in PROJECTS]
 open(os.path.join(OUT, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>https://studiolabrune.com/{u}</loc></url>' for u in urls) + '</urlset>\n')
