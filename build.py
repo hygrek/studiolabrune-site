@@ -409,7 +409,7 @@ def redirect(path, to):
 redirect('parcours', '/a-propos.html'); redirect('portfolio', '/projets/'); redirect('contact', '/contact.html')
 page('404.html', 'Page introuvable · studio.La Brune', 'Page introuvable.', """<script>if(location.pathname.indexOf('/portfolio-collections')===0)location.replace('/projets/')</script>
 <section class="phead"><div class="wrap"><h1>Page introuvable</h1><p class="sub lede">Cette page n'existe pas ou a été déplacée.</p><p style="margin-top:28px"><a class="btn" href="projets/">Voir les projets</a></p></div></section>""")
-fp = os.path.join(OUT, '404.html'); open(fp, 'w').write(open(fp).read().replace('<head>', '<head>\n<base href="/">', 1))
+fp = os.path.join(OUT, '404.html'); html404 = open(fp).read(); open(fp, 'w').write(html404.replace('<head>', '<head>\n<base href="/">', 1))
 open(os.path.join(OUT, 'CNAME'), 'w').write('studiolabrune.com\n')
 open(os.path.join(OUT, '.nojekyll'), 'w').write('')
 open(os.path.join(OUT, 'robots.txt'), 'w').write('User-agent: *\nAllow: /\nSitemap: https://studiolabrune.com/sitemap.xml\n')
